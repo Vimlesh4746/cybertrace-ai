@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CYBERTRACE AI</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="login" class="hidden"><form id="lf" class="card login-card"><h1>CYBERTRACE <span>AI</span></h1><p class="muted">Financial cybercrime intelligence &amp; withdrawal-location forecasting</p>
+<div id="lmode"><input id="l_email" placeholder="Email" autocomplete="username"><input id="l_pw" type="password" placeholder="Password" autocomplete="current-password">
+<div class="reg hidden"><input id="r_name" placeholder="Full name"><input id="r_org" placeholder="New organization name"></div>
+<button class="btn" type="submit" id="l_btn">Sign in</button><a href="#" id="toggle" class="muted">Create a new organization account</a><div id="lerr" class="err"></div></div>
+<p class="muted small">Demo: admin@cybertrace.local / Admin@12345<br>analyst@cybertrace.local / Analyst@12345 &middot; viewer@cybertrace.local / Viewer@12345<br>scientist@cybertrace.local / Scientist@12345</p></form></div>
+<div id="app" class="hidden"><aside><div class="brand">CYBERTRACE <span>AI</span></div><nav id="nav"></nav><div class="who"><div id="who"></div><button class="btn small ghost" id="logout">Sign out</button></div></aside>
+<main><header><h2 id="title"></h2><div class="hdr-r"><span class="pill" id="notif" title="Notifications">0</span></div></header><section id="view"></section></main></div>
+<div id="modal" class="hidden"><div class="card modal-body"><button class="btn small ghost" id="mclose" style="float:right">Close</button><div id="mbody"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="app.js"></script></body></html>

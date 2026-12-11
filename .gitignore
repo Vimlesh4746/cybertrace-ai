@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.pytest_cache/
+data/cybertrace.db
+data/.secret
+data/uploads/
+data/models/
+data/reports/
